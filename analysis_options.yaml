@@ -1,0 +1,9 @@
+include:
+  - lib
+  - test
+  - integration_test
+
+linter:
+  rules:
+    - avoid_print
+    - prefer_const_constructors
