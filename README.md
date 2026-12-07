@@ -21,3 +21,4 @@ Play Store-এ প্রকাশের আগে:
 - applicationId/package name চূড়ান্ত করতে হবে।
 
 মোবাইল থেকে শুধু ZIP খুললেই AAB তৈরি হবে না; Flutter build করার জন্য Flutter/Android build environment দরকার।
+arf
